@@ -15,7 +15,7 @@ A local-first monthly expense tracker controlled from Telegram. You text a bot, 
    python bot.py
    ```
 5. Open `dashboard.html` directly from this folder. It reads `data.js` with a script tag, so no web server or internet is needed for the dashboard.
-
+ 
 ## Example Messages
 
 ```text
